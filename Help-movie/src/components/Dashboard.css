@@ -1,0 +1,348 @@
+.dashboard-container { 
+    display: flex; 
+    min-height: 100vh; 
+    background-color: #ffffff; /* Fondo blanco total */
+}
+
+.sidebar { 
+    width: 250px; 
+    background-color: #004d26; /* Verde institucional */
+    color: white; 
+    padding: 20px; 
+}
+
+.main-content { 
+    flex: 1; 
+    padding: 40px; 
+}
+
+.user-email { 
+    color: #666; 
+    font-size: 16px; 
+    margin-bottom: 20px; 
+}
+
+.stat-card { 
+    border: 1px solid #ddd; 
+    padding: 20px; 
+    border-radius: 8px; 
+    display: inline-block; 
+    margin-right: 10px; 
+}
+
+.logout-button { 
+    margin-top: 50px; 
+    background: red; 
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    cursor: pointer; 
+}
+
+/* Estilo para los datos del usuario */
+.user-details {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  line-height: 2.5; /* Esto da espacio vertical entre cada línea */
+}
+
+/* Espacio entre el título y los datos */
+.user-details h2 {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #004d26; /* Línea decorativa verde */
+  padding-bottom: 10px;
+}
+
+/* Espacio para el botón de editar */
+.user-details button {
+  margin-top: 20px;
+  padding: 10px 20px;
+}
+
+.registro-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.registro-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.btn-verde {
+  background-color: #004d26; /* Tu verde institucional */
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* Centrar el contenedor principal */
+.user-details {
+  background-color: white; /* Fondo blanco */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 50px auto; /* Centrado en la pantalla */
+  text-align: left;
+}
+
+/* Estilo para los botones */
+.btn-blanco {
+  background-color: white;
+  color: #004d26; /* Texto verde para que resalte */
+  border: 2px solid #004d26;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+  font-weight: bold;
+}
+
+.dashboard-container {
+    display: flex; /* Esto pone el sidebar al lado del contenido */
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #004d26; /* Tu verde institucional */
+    color: white;
+    padding: 20px;
+}
+
+.main-content {
+    flex: 1; /* Ocupa el resto de la pantalla */
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #004d26;
+  color: white;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+/* Esto fuerza a que todo el cuerpo y el contenedor ocupen la pantalla */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  display: flex !important; /* Fuerza el layout horizontal */
+  height: 100vh !important; /* Fuerza la altura total */
+  width: 100vw !important;  /* Fuerza el ancho total */
+  background-color: #ffffff;
+}
+
+.sidebar {
+  width: 250px !important;
+  background-color: #004d26 !important; /* Verde institucional */
+  color: white !important;
+  padding: 20px;
+  flex-shrink: 0; /* Evita que el menú se encoja */
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+/* Contenedor principal que divide pantalla en dos */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+/* Sidebar Verde Institucional */
+.sidebar {
+  width: 250px;
+  background-color: #004d26;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Contenido Principal */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  justify-content: center; /* Centra la tarjeta de datos */
+  align-items: flex-start;
+}
+
+/* Tarjeta de datos */
+.user-details {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.logout-btn {
+  margin-top: auto; /* Empuja el botón al final del sidebar */
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+
+.dashboard-container {
+  display: flex !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar {
+  width: 250px !important;
+  background-color: #004d26 !important;
+  color: white !important;
+  padding: 20px;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important; /* Mantiene el botón abajo */
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.logout-btn {
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.user-details {
+  border: 1px solid #ddd;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+.sidebar {
+  width: 250px !important;
+  background-color: #004d26 !important;
+  color: white !important;
+  padding: 20px;
+  display: flex !important;
+  flex-direction: column !important;
+  /* CAMBIA ESTO: De 'space-between' a 'flex-start' */
+  justify-content: flex-start !important; 
+}
+
+/* Agrega esto para dar espacio entre el menú y el botón */
+.logout-btn {
+  margin-top: 50px !important; /* Aumenta o disminuye este valor para subirlo más */
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* src/components/Dashboard.css */
+.dashboard-container {
+  display: flex !important; /* Fuerza el layout horizontal */
+  min-height: 100vh !important;
+  width: 100% !important;
+  background-color: #f4f4f4 !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.sidebar {
+  width: 250px !important;
+  background-color: #004d26 !important; /* Tu verde institucional */
+  color: white !important;
+  padding: 20px;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-shrink: 0 !important; /* Evita que el menú se encoja */
+}
+
+.main-content {
+  flex: 1 !important; /* Ocupa el resto de la pantalla */
+  padding: 40px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  background-color: #ffffff !important;
+}
+
+.logout-btn {
+  margin-top: 50px !important; /* Controla qué tan arriba está */
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Esto asegura que los datos no se peguen al borde y se vean centrados */
+.user-details {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin: 20px; /* Esto le da "aire" a la tarjeta */
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Esto mantiene el menú verde ordenado */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Mantiene el botón abajo si lo deseas */
+  padding-bottom: 20px;
+}

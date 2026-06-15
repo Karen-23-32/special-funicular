@@ -1,0 +1,115 @@
+.login-wrapper { 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh; 
+  background-color: #ffffff; /* Blanco puro */
+}
+
+.login-card { 
+  border: 1px solid #e0e0e0; 
+  padding: 40px; 
+  width: 350px; 
+  border-radius: 12px; 
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Sombra elegante */
+  background-color: #ffffff; 
+  text-align: center;
+}
+
+h2 { margin-bottom: 5px; color: #1a1a1a; }
+h3 { margin-bottom: 25px; color: #555; font-weight: 500; }
+
+input { 
+  width: 100%; 
+  padding: 12px; 
+  margin-bottom: 15px; 
+  border: 1px solid #cccccc; 
+  border-radius: 6px; 
+  box-sizing: border-box; 
+}
+
+.login-button { 
+  width: 100%; 
+  padding: 12px; 
+  background-color: #004d26; /* Verde institucional */
+  color: white; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.login-button:hover { 
+  background-color: #00331a; 
+}
+
+/* Espaciado para el botón de registro */
+.register-link {
+  margin-top: 20px !important; /* Separa el botón del formulario */
+  padding: 10px;
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Espaciado general para inputs dentro de la tarjeta */
+.login-card input {
+  margin-bottom: 15px; /* Separa los inputs entre sí */
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.registro-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.registro-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.btn-verde {
+  background-color: #004d26; /* Tu verde institucional */
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* Espacio entre cada campo de entrada */
+.login-card input {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px; /* AQUÍ ESTÁ EL ESPACIO QUE BUSCAS */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Asegura que el padding no rompa el ancho */
+}
+
+/* Espacio específico para el select */
+.login-card select {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+/* Margen para los botones */
+.login-button {
+  margin-bottom: 15px;
+}
